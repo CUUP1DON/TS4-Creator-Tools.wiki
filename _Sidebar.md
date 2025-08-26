@@ -3,13 +3,21 @@
 
 ## TS4 Creator Tools
 - [[TS4CT ‐ Anim Importer]]
-  - [[User-Guide.Basic-Usage|Basic Usage]]
-  - [[User-Guide.Advanced-Features|Advanced Features]]
-  - [[User-Guide.Shortcuts|Keyboard Shortcuts]]
+- [[TS4CT ‐ Asset Importer]]
+- [[TS4CT ‐ REF]]
+- [[TS4CT ‐ Mesh]]
+- [[TS4CT ‐ UVs]]
+- [[TS4CT ‐ Weights]]
+- [[TS4CT ‐ LOD Creation]]
+- [[TS4CT ‐ Vertex Paints]]
 
 ## TS4CT: Custom Importer
-- [[Development-Setup]]
-- [[API-Reference]]
+- [[TS4CT:CI ‐ Asset Folder]]
+- [[TS4CT:CI ‐ CAS]]
+- [[TS4CT:CI ‐ Body]]
+- [[TS4CT:CI ‐ Rig]]
+- [[TS4CT:CI ‐ Animations]]
+- [[TS4CT:CI ‐ Settings]]
 
 ## TS4CT: Doll Maker
 - [[WIP]]
