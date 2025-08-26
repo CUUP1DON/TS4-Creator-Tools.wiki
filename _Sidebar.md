@@ -17,7 +17,6 @@
 - [[TS4CT:CI ‐ Body]]
 - [[TS4CT:CI ‐ Rig]]
 - [[TS4CT:CI ‐ Animations]]
-- [[TS4CT:CI ‐ Settings]]
 
 ## TS4CT: Doll Maker
 - [[TS4CT:DM]]
