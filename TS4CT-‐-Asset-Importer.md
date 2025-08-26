@@ -1,5 +1,5 @@
 ### Load Base Body
-The main body importer contains all of the default EA bodies: Adult, Child, Toddler and Infant. For each body, you have the option to import it's head, top, bottom, feet and full body. You can use this to fit your meshes to or use them as reference meshes in data transfers.
+The main body importer contains all of the default EA bodies: Adult, Child, Toddler and Infant. For each body, you have the option to import it's head, top, bottom, feet and full body.
 
 <img width="971" height="505" alt="body base" src="https://github.com/user-attachments/assets/7aa92e31-6fd1-40e3-b1df-0a3b1e49d6a2" />
 
