@@ -1,9 +1,8 @@
 ## How To Install
 - [[Installation]]
-  - [[Installation-Requirements|Requirements]]
 
 ## TS4 Creator Tools
-- [[User-Guide|Overview]]
+- [[TS4CT ‐ Anim Importer]]
   - [[User-Guide.Basic-Usage|Basic Usage]]
   - [[User-Guide.Advanced-Features|Advanced Features]]
   - [[User-Guide.Shortcuts|Keyboard Shortcuts]]
