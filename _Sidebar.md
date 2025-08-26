@@ -2,8 +2,8 @@
 - [[Installation]]
 
 ## TS4 Creator Tools
-- [[TS4CT ‐ Anim Importer]]
 - [[TS4CT ‐ Asset Importer]]
+- [[TS4CT ‐ Anim Importer]]
 - [[TS4CT ‐ REF]]
 - [[TS4CT ‐ Mesh]]
 - [[TS4CT ‐ UVs]]
