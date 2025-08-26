@@ -1,15 +1,13 @@
-## Getting Started
+## How To Install
 - [[Installation]]
   - [[Installation-Requirements|Requirements]]
-  - [[Installation-Manual-Install|Manual Installation]]
-  - [[Installation-Troubleshooting|Troubleshooting]]
 
-## User Guide
+## TS4 Creator Tools
 - [[User-Guide|Overview]]
   - [[User-Guide.Basic-Usage|Basic Usage]]
   - [[User-Guide.Advanced-Features|Advanced Features]]
   - [[User-Guide.Shortcuts|Keyboard Shortcuts]]
 
-## Development
+## TS4CT: Custom Importer
 - [[Development-Setup]]
 - [[API-Reference]]
