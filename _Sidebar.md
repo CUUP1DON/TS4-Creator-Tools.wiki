@@ -20,4 +20,4 @@
 - [[TS4CT:CI ‐ Settings]]
 
 ## TS4CT: Doll Maker
-- [[WIP]]
+- [[TS4CT:DM]]
