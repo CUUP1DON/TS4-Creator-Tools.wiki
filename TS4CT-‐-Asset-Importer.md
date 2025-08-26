@@ -1,4 +1,3 @@
-# Asset Importer
 ### Load Base Body
 The main body importer contains all of the default EA bodies: Adult, Child, Toddler and Infant. For each body, you have the option to import it's head, top, bottom, feet and full body. You can use this to fit your meshes to or use them as reference meshes in data transfers.
 
