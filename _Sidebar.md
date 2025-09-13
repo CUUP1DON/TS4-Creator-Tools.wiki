@@ -11,7 +11,7 @@
 - [[TS4CT ‐ Transparency]]
 - [[TS4CT ‐ LOD Creation]]
 - [[TS4CT ‐ Vertex Paints]]
-- [[TS4CT - Bake]]
+- [[TS4CT ‐ Bake]]
 
 ## TS4CT: Custom Importer
 - [[TS4CT:CI ‐ Asset Folder]]
