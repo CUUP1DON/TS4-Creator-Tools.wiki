@@ -1,7 +1,7 @@
-### Mark Strip Boundary
+### Mark Boundary
 In edit mode, it will mark the boundary used to determine what edge to split the mesh at.
 
-### Clear Strip Boundary
+### Clear Boundary
 Will clear the boundary you marked.
 
 ### Fix Transparency
