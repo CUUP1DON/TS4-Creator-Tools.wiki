@@ -8,7 +8,7 @@
 - [[TS4CT ‐ Mesh]]
 - [[TS4CT ‐ UVs]]
 - [[TS4CT ‐ Weights]]
-- [[[TS4CT ‐ Transparency]]
+- [[TS4CT ‐ Transparency]]
 - [[TS4CT ‐ LOD Creation]]
 - [[TS4CT ‐ Vertex Paints]]
 - [[TS4CT - Bake]]
